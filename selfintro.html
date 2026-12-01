@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GET TO KNOW ME</title>
+
+<style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+    color: white;
+}
+
+
+.navbar {
+    position: absolute;
+    top: 45px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.navbar a:hover {
+    color: #DCECF7;
+}
+
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1200px;
+    width: 100%;
+    min-height: 100vh;
+    margin: auto;
+    padding: 100px 40px 40px;
+}
+
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 360px;
+    height: 640px;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+
+.about-content {
+    flex: 1.2;
+    max-width: 600px;
+}
+
+.about-title {
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.info-card {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.info-card h2 {
+    margin-bottom: 15px;
+}
+
+.info-card ul {
+    margin-left: 20px;
+}
+
+.info-card li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.music-box {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.music-box h2 {
+    margin-bottom: 15px;
+}
+
+.music-box marquee {
+    margin-bottom: 15px;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.music-box iframe {
+    width: 100%;
+    height: 152px;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* DIGITAL CLOCK */
+.digital-clock {
+    position: absolute;
+    top: 125px;
+    left: 12%;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+}
+
+.clock-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+#clock {
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+#date {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+@media (max-width: 900px) {
+
+    .about-container {
+        flex-direction: column;
+        padding-top: 130px;
+        gap: 40px;
+    }
+
+    .navbar {
+        left: 15px;
+        right: 15px;
+        justify-content: center;
+    }
+
+    .navbar a {
+        margin-left: 10px;
+        font-size: 11px;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 280px;
+        height: 400px;
+    }
+
+    /* DIGITAL CLOCK MOBILE */
+    .digital-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: 130px auto -100px;
+        width: 280px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="menu">
+        <a href="homepage.html">HOME</a>
+        <a href="selfintro.html">ABOUT ME</a>
+        <a href="familia.html">GALLERY</a>
+        <a href="edupage.html">EDUCATION</a>
+        <a href="exppage.html">EXPERIENCES</a>
+        <a href="contactme.html">CONTACT</a>
+    </div>
+</div>
+
+
+<!-- DIGITAL CLOCK -->
+<div class="digital-clock">
+
+    <p class="clock-label">CURRENT TIME</p>
+
+    <h2 id="clock">00:00:00 AM</h2>
+
+    <p id="date">Loading date...</p>
+
+</div>
+
+
+<section class="about-container">
+
+    
+    <div class="about-image">
+        <img src="gmbr2.jpg" alt="My Picture">
+    </div>
+
+   
+    <div class="about-content">
+
+        <h1 class="about-title">GET TO KNOW ME</h1>
+
+     
+        <div class="info-card">
+
+            <h2>Personal Information</h2>
+
+            <ul>
+                <li>
+                    <b>Full Name:</b>
+                    Siti Fatimah Az Zahra Binti Mohd Zahir
+                </li>
+
+                <li>
+                    <b>Programme:</b>
+                    Diploma in Information Management
+                </li>
+
+                <li>
+                    <b>University:</b>
+                    UiTM Cawangan Johor
+                </li>
+
+                <li>
+                    <b>Campus:</b>
+                    Segamat
+                </li>
+            </ul>
+
+        </div>
+
+      
+        <div class="music-box">
+
+            <h2>MY FAVOURITE MUSIC</h2>
+
+            <marquee>I LOVE DAYANG NURFAIZAH ♡</marquee>
+
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6g4ZuCOfJyY48vCaxA4yRu?utm_source=generator&si=39bb26ea58f64d7f" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+            <marquee>I LOVE MOJO ♡</marquee>
+
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4cxcEJwqlKFEIbu5q0f2gu?utm_source=generator&si=e647dbea0ee942e3" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+            <marquee>I LOVE JAMES ARTHUR ♡</marquee>
+
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3DBJE1Zndql25OGUQSv7aD?utm_source=generator&si=4dedc035166c4018" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JAVASCRIPT DIGITAL CLOCK -->
+<script>
+
+function updateClock() {
+
+    const now = new Date();
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuala_Lumpur",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    });
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuala_Lumpur",
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+    });
+
+    document.getElementById("clock").textContent = time;
+    document.getElementById("date").textContent = date;
+
+}
+
+updateClock();
+
+setInterval(updateClock, 1000);
+
+</script>
+
+</body>
+</html>

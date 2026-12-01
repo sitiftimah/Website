@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Experiences</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+            color: white;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 45px;
+            left: 60px;
+            right: 60px;
+            display: flex;
+            justify-content: flex-end;
+            font-size: 15px;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .navbar a:hover {
+            color: #DCECF7;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: auto;
+            padding-top: 140px;
+            padding-bottom: 60px;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 42px;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 15px;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+            opacity: 0.85;
+        }
+
+
+        .section-title {
+            font-size: 26px;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            border-left: 5px solid white;
+            padding-left: 15px;
+        }
+
+        .experience-section {
+            margin-bottom: 65px;
+        }
+
+         .experience-card {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.22);
+        }
+
+        .experience-photo {
+            width: 180px;
+            min-width: 180px;
+            height: 180px;
+            border-radius: 15px;
+            overflow: hidden;
+            background: rgba(255,255,255,0.2);
+            border: 1px dashed rgba(255,255,255,0.7);
+        }
+
+        .experience-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .experience-content {
+            flex: 1;
+        }
+
+        .experience-content h3 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .experience-content p {
+            font-size: 15px;
+            line-height: 1.8;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .experience-content b {
+            color: #DCECF7;
+        }
+
+        .activity-list {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 18px;
+            padding: 10px 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        }
+
+        .activity-link {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 22px 10px;
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255,255,255,0.25);
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .activity-link:last-child {
+            border-bottom: none;
+        }
+
+        .activity-number {
+            opacity: 0.65;
+            font-size: 13px;
+            min-width: 25px;
+        }
+
+        .activity-name {
+            flex: 1;
+            line-height: 1.6;
+        }
+
+        .activity-arrow {
+            font-size: 20px;
+        }
+
+        .activity-link:hover {
+            color: #DCECF7;
+            padding-left: 18px;
+        }
+
+        @media (max-width: 900px) {
+            .navbar {
+                left: 20px;
+                right: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .navbar a {
+                margin-left: 0;
+            }
+
+            .container {
+                padding-top: 160px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .page-title {
+                font-size: 30px;
+            }
+
+            .section-title {
+                font-size: 21px;
+            }
+
+            .experience-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .experience-photo {
+                width: 100%;
+                max-width: 250px;
+                height: 200px;
+            }
+
+            .activity-link {
+                gap: 12px;
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="menu">
+            <a href="homepage.html">HOME</a>
+            <a href="selfintro.html">ABOUT ME</a>
+            <a href="familia.html">GALLERY</a>
+            <a href="edupage.html">EDUCATION</a>
+            <a href="exppage.html">EXPERIENCES</a>
+            <a href="contactme.html">CONTACT</a>
+        </div>
+    </div>
+
+
+    <div class="container">
+
+        <h1 class="page-title">MY EXPERIENCES</h1>
+
+        <p class="subtitle">
+            MY JOURNEY, INVOLVEMENT & ACHIEVEMENTS
+        </p>
+
+
+        <div class="experience-section">
+
+            <h2 class="section-title">
+                LEADERSHIP & ORGANIZATION
+            </h2>
+
+
+            <div class="experience-card">
+
+                <div class="experience-photo">
+                    <img src="gmbr18.jpg"
+                         alt="Platoon Leader Experience">
+                </div>
+
+                <div class="experience-content">
+
+                    <h3>Platoon Leader</h3>
+
+                    <p>
+                        <b>Organization:</b>
+                        Fire and Rescue Uniformed Unit
+                    </p>
+
+                    <p>
+                        Served as a Platoon Leader during secondary
+                        school. This experience helped me develop
+                        leadership, teamwork, discipline and
+                        communication skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-photo">
+                    <img src="gmbr19.jpg"
+                         alt="Multimedia Exco Experience">
+                </div>
+
+                <div class="experience-content">
+
+                    <h3>Multimedia Exco Member</h3>
+
+                    <p>
+                        <b>Organization:</b>
+                        Briged Sukarelawan UiTM Johor
+                    </p>
+
+                    <p>
+                        Served as a Multimedia Exco Member,
+                        involved in photography and videography
+                        during club activities and programmes.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-section">
+
+            <h2 class="section-title">
+                INDUSTRIAL TRAINING
+            </h2>
+
+            <div class="experience-card">
+
+                <div class="experience-photo">
+                    <img src="gmbr20.jpg"
+                         alt="Industrial Training at PPD Kota Tinggi">
+                </div>
+
+                <div class="experience-content">
+
+                    <h3>Industrial Trainee</h3>
+
+                    <p>
+                        <b>Organization:</b>
+                        Pejabat Pendidikan Daerah Kota Tinggi
+                    </p>
+
+                    <p>
+                        <b>Duration:</b>
+                        27 July 2026 – 18 September 2026
+                    </p>
+
+                    <p>
+                        <b>Department:</b>
+                        Sektor SIP and BPK
+                    </p>
+
+                    <p>
+                        Gained practical experience in administrative
+                        and records-related tasks, including file
+                        arrangement, document handling, checking forms,
+                        preparing meeting minutes and assisting with
+                        office programmes and events.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-section">
+
+            <h2 class="section-title">
+                ACTIVITIES & PARTICIPATION
+            </h2>
+
+            <div class="activity-list">
+
+                <a href="stem.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">01</span>
+
+                    <span class="activity-name">
+                        Young STEMist Expo 2023
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+
+                <a href="mentalhealth.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">02</span>
+
+                    <span class="activity-name">
+                        World Mental Health Day 2024
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+
+                <a href="hiking.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">03</span>
+
+                    <span class="activity-name">
+                        ISVH 2022 – International Spadu Virtual Hiking
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+
+                <a href="patriotisme.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">04</span>
+
+                    <span class="activity-name">
+                        Larian Patriotisme UiTM @ Segamat
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+
+                <a href="sentuhan.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">05</span>
+
+                    <span class="activity-name">
+                        Sentuhan Terakhir Dari Sang Bidadari
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+
+                <a href="naturewalk.pdf"
+                   target="_blank"
+                   class="activity-link">
+
+                    <span class="activity-number">06</span>
+
+                    <span class="activity-name">
+                        Nature Fun Walk
+                    </span>
+
+                    <span class="activity-arrow">↗</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

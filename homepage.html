@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to My Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+            min-height: 100vh;
+            color: white;
+        }
+
+        header {
+            width: 100%;
+            padding: 35px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 18px;
+            letter-spacing: 3px;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #A8F0ED;
+        }
+
+        .home {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 40px 7%;
+        }
+
+        .home-image {
+            width: 35%;
+            height: 430px;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .home-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .home-content {
+            width: 65%;
+            padding-left: 30px;
+        }
+
+        .home-content h4 {
+            font-size: 15px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            color: #D5F5F2;
+        }
+
+        .home-content h1 {
+            font-size: 68px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .home-content p {
+            font-size: 16px;
+            line-height: 1.6;
+            max-width: 600px;
+            color: #F1F8F8;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 32px;
+            border: 1px solid white;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: white;
+            color: #0D5963;
+        }
+
+        @media screen and (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .home {
+                flex-direction: column;
+                justify-content: center;
+                padding: 30px 7%;
+            }
+
+            .home-image {
+                width: 80%;
+                height: 350px;
+                margin-bottom: 30px;
+            }
+
+            .home-content {
+                width: 100%;
+                padding-left: 0;
+                text-align: center;
+            }
+
+            .home-content h1 {
+                font-size: 45px;
+            }
+
+            .home-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SITI FATIMAH</div>
+
+        <nav>
+            <a href="homepage.html">HOME</a>
+            <a href="selfintro.html">ABOUT ME</a>
+            <a href="edupage.html">EDUCATION</a>
+            <a href="exppage.html">EXPERIENCES</a>
+            <a href="contactme.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="home">
+
+        <div class="home-image">
+            <img src="gmbr1.jpg" alt="My Photo">
+        </div>
+
+        <div class="home-content">
+
+            <h4>LET'S GET TO</h4>
+
+            <h1>KNOW ME</h1>
+
+            <p>
+                Hello! My name is Siti Fatimah Az Zahra
+                Binti Mohd Zahir. I am currently pursuing
+                a Diploma in Information Management at
+                Universiti Teknologi MARA (UiTM), Johor
+                Campus, Segamat.
+
+                I am someone who enjoys learning new
+                things, exploring creative ideas and
+                gaining new experiences. Throughout my
+                academic journey, I have developed an
+                interest in information management,
+                administrative activities, photography
+                and multimedia.
+
+                This website is a little introduction to
+                who I am, my educational background,
+                skills, experiences and some memorable
+                moments in my life. Feel free to explore
+                and get to know me better!
+            </p>
+
+            <a href="selfintro.html" class="button">
+                TO KNOW MORE
+            </a>
+
+        </div>
+
+    </section>
+
+    <script>
+        const hour = new Date().getHours();
+        let greeting;
+
+        if (hour < 12) {
+            greeting = "GOOD MORNING!";
+        } else if (hour < 18) {
+            greeting = "GOOD AFTERNOON!";
+        } else {
+            greeting = "GOOD EVENING!";
+        }
+
+        console.log(greeting + " WELCOME TO MY WEBSITE!");
+    </script>
+
+</body>
+</html>

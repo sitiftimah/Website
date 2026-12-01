@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Education</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+            color: white;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+        }
+
+        /* NAVIGATION BAR */
+        .navbar {
+            position: absolute;
+            top: 45px;
+            left: 60px;
+            right: 60px;
+            display: flex;
+            justify-content: flex-end;
+            font-size: 15px;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .navbar a:hover {
+            color: #DCECF7;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            max-width: 1100px;
+            width: 90%;
+            margin: auto;
+            padding-top: 140px;
+            padding-bottom: 60px;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 42px;
+            letter-spacing: 4px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 15px;
+            letter-spacing: 3px;
+            margin-bottom: 55px;
+            opacity: 0.85;
+        }
+
+        /* EDUCATION BOX */
+        .education-box {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .education-box:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.22);
+        }
+
+        /* EDUCATION LOGO */
+        .education-icon {
+            min-width: 130px;
+            width: 130px;
+            height: 130px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .education-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* EDUCATION DETAILS */
+        .education-content {
+            flex: 1;
+        }
+
+        .education-content h2 {
+            font-size: 23px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        .education-content h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        /* CLICKABLE INSTITUTION NAME */
+        .education-content h3 a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .education-content h3 a:hover {
+            color: #DCECF7;
+            text-decoration: underline;
+        }
+
+        .education-content p {
+            font-size: 15px;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        .education-content b {
+            color: #DCECF7;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 900px) {
+            .navbar {
+                left: 20px;
+                right: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .navbar a {
+                margin-left: 0;
+            }
+
+            .container {
+                padding-top: 160px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .education-box {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .page-title {
+                font-size: 30px;
+            }
+
+            .education-content h2 {
+                font-size: 19px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+        <div class="menu">
+            <a href="homepage.html">HOME</a>
+            <a href="selfintro.html">ABOUT ME</a>
+            <a href="familia.html">GALLERY</a>
+            <a href="edupage.html">EDUCATION</a>
+            <a href="exppage.html">EXPERIENCES</a>
+            <a href="contactme.html">CONTACT</a>
+        </div>
+    </div>
+
+
+    <!-- EDUCATION SECTION -->
+    <div class="container">
+
+        <h1 class="page-title">MY EDUCATION</h1>
+
+        <p class="subtitle">MY ACADEMIC JOURNEY</p>
+
+
+        <!-- 01 PRIMARY EDUCATION -->
+        <div class="education-box">
+
+            <div class="education-icon">
+                <img src="gmbr15.jpg"
+                     alt="SK Taman Nusa Damai Logo">
+            </div>
+
+            <div class="education-content">
+
+                <h2>01 — PRIMARY EDUCATION</h2>
+
+                <h3>
+                    <a href="https://sktamannusadamai.blogspot.com/"
+                       target="_blank">
+                        Sekolah Kebangsaan Taman Nusa Damai
+                    </a>
+                </h3>
+
+                <p>
+                    I began my educational journey at
+                    Sekolah Kebangsaan Taman Nusa Damai.
+                </p>
+
+                <p>
+                    <b>Level:</b> Primary School Education
+                </p>
+
+                <p>
+                    <b>Website:</b> Click the school name above to visit.
+                </p>
+
+            </div>
+        </div>
+
+
+        <!-- 02 SECONDARY EDUCATION -->
+        <div class="education-box">
+
+            <div class="education-icon">
+                <img src="gmbr16.jpg"
+                     alt="SMK Taman Nusa Damai Logo">
+            </div>
+
+            <div class="education-content">
+
+                <h2>02 — SECONDARY EDUCATION</h2>
+
+                <h3>
+                    <a href="https://standjohor.edupage.org/"
+                       target="_blank">
+                        SMK Taman Nusa Damai
+                    </a>
+                </h3>
+
+                <p>
+                    I continued my studies at SMK Taman Nusa Damai,
+                    where I gained valuable knowledge and experiences
+                    throughout my secondary school years.
+                </p>
+
+                <p>
+                    <b>Qualification:</b> Sijil Pelajaran Malaysia (SPM)
+                </p>
+
+                <p>
+                    <b>Website:</b> Click the school name above to visit.
+                </p>
+
+            </div>
+        </div>
+
+
+        <!-- 03 HIGHER EDUCATION -->
+        <div class="education-box">
+
+            <div class="education-icon">
+                <img src="gmbr17.jpg"
+                     alt="UiTM Logo">
+            </div>
+
+            <div class="education-content">
+
+                <h2>03 — HIGHER EDUCATION</h2>
+
+                <h3>
+                    <a href="https://www.uitm.edu.my/"
+                       target="_blank">
+                        Universiti Teknologi MARA (UiTM)
+                    </a>
+                </h3>
+
+                <p>
+                    Currently pursuing a Diploma in Information
+                    Management at the Faculty of Information Science,
+                    UiTM Cawangan Johor, Kampus Segamat.
+                </p>
+
+                <p>
+                    <b>Programme:</b> Diploma in Information Management
+                </p>
+
+                <p>
+                    <b>Institution:</b> UiTM Cawangan Johor, Kampus Segamat
+                </p>
+
+                <p>
+                    <b>Website:</b> Click the institution name above to visit.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+            color: white;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 45px;
+            left: 60px;
+            right: 60px;
+            display: flex;
+            justify-content: flex-end;
+            font-size: 15px;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .navbar a:hover {
+            color: #DCECF7;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 90%;
+            margin: auto;
+            padding-top: 170px;
+            padding-bottom: 70px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 45px;
+            letter-spacing: 5px;
+            margin-bottom: 18px;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            letter-spacing: 2px;
+            line-height: 1.8;
+            margin-bottom: 55px;
+            opacity: 0.9;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .contact-card {
+            background: rgba(255,255,255,0.16);
+            border: 1px solid rgba(255,255,255,0.35);
+            border-radius: 20px;
+            padding: 35px 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.25);
+        }
+
+        .contact-icon {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .contact-card h3 {
+            font-size: 19px;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-card a:hover {
+            color: #DCECF7;
+            text-decoration: underline;
+        }
+
+        .social-section {
+            margin-top: 35px;
+        }
+
+        .social-section h2 {
+            font-size: 22px;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .social-link {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            border: 1px solid rgba(255,255,255,0.7);
+            padding: 13px 30px;
+            border-radius: 30px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            background: white;
+            color: #0D5963;
+        }
+
+        .home-button {
+            display: inline-block;
+            margin-top: 55px;
+            padding: 13px 30px;
+            border-radius: 30px;
+            background: white;
+            color: #0D5963;
+            text-decoration: none;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .home-button:hover {
+            background: #DCECF7;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 900px) {
+            .navbar {
+                left: 20px;
+                right: 20px;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .navbar a {
+                margin-left: 0;
+            }
+
+            .container {
+                padding-top: 180px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .page-title {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="menu">
+            <a href="homepage.html">HOME</a>
+            <a href="selfintro.html">ABOUT ME</a>
+            <a href="familia.html">GALLERY</a>
+            <a href="edupage.html">EDUCATION</a>
+            <a href="exppage.html">EXPERIENCES</a>
+            <a href="contactme.html">CONTACT</a>
+        </div>
+    </div>
+	
+
+    <div class="container">
+
+        <h1 class="page-title">GET IN TOUCH</h1>
+
+        <p class="subtitle">
+            THANK YOU FOR VISITING MY PERSONAL WEBSITE.
+            <br>
+            FEEL FREE TO CONTACT ME THROUGH THE DETAILS BELOW.
+        </p>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">✉</div>
+
+                <h3>EMAIL</h3>
+
+                <a href="mailto:ssfatimah1108@gmail.com">
+                    ssfatimah1108@gmail.com
+                </a>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">☎</div>
+
+                <h3>PHONE NUMBER</h3>
+
+                <a href="tel:0194287108">
+                    019-428 7108
+                </a>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">◎</div>
+
+                <h3>INSTAGRAM</h3>
+
+                <a href="https://www.instagram.com/whooz_zz1/"
+                   target="_blank">
+                    @whooz_zz1
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="social-section">
+
+            <h2>LET'S CONNECT!</h2>
+
+            <a href="https://www.instagram.com/whooz_zz1/"
+               target="_blank"
+               class="social-link">
+
+                VISIT MY INSTAGRAM ↗
+
+            </a>
+
+        </div>
+
+
+        <a href="homepage.html" class="home-button">
+            ← BACK TO HOME
+        </a>
+
+    </div>
+
+
+    <footer>
+        © 2026 SITI FATIMAH AZ ZAHRA | PERSONAL WEBSITE
+    </footer>
+
+</body>
+</html>

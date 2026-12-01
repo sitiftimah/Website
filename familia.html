@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MY GALLERY</title>
+
+<style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+	}
+
+
+	body {
+    		min-height: 100vh;
+    		background: radial-gradient(circle at top, #0D5963, #E8F1F2);
+    		color: white;
+	}
+
+
+	.navbar {
+    		position: absolute;
+    		top: 45px;
+    		left: 60px;
+    		right: 60px;
+    		display: flex;
+   	 	justify-content: flex-end;
+   		font-size: 15px;
+    		letter-spacing: 2px;
+	}
+
+	.navbar a {
+    		color: white;
+   	 	text-decoration: none;
+    		margin-left: 25px;
+	}
+
+	.navbar a:hover {
+    	color: #DCECF7;
+	}
+
+	.gallery-container {
+    		max-width: 1400px;
+   		width: 95%;
+    		margin: auto;
+    		padding: 130px 20px 60px;
+	}
+
+	.gallery-title {
+    		text-align: center;
+    		font-size: 45px;
+    		margin-bottom: 15px;
+	}
+
+	.gallery-description {
+    		text-align: center;
+    		letter-spacing: 2px;
+    		margin-bottom: 45px;
+	}
+
+	.gallery-category {
+    		margin-bottom: 50px;
+	}
+
+	.category-title {
+    		font-size: 28px;
+    		margin-bottom: 20px;
+    		padding-bottom: 12px;
+    		border-bottom: 2px solid rgba(255,255,255,0.5);
+	}
+
+	.gallery-grid {
+    		display: grid;
+    		grid-template-columns: repeat(5, 1fr);
+    		gap: 15px;
+	}
+
+	.gallery-card {
+    		background: rgba(255,255,255,0.15);
+   		border: 1px solid rgba(255,255,255,0.3);
+    		border-radius: 20px;
+    		padding: 12px;
+    		text-align: center;
+    		box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    		transition: 0.3s;
+	}
+
+	.gallery-card:hover {
+    		transform: translateY(-6px);
+	}
+
+	.gallery-card img,
+	.gallery-card video {
+    		width: 100%;
+    		aspect-ratio: 3 / 4;
+    		height: auto;
+    		object-fit: cover;
+    		border-radius: 12px;
+	}
+
+	.gallery-card h3 {
+    		font-size: 14px;
+    		margin-top: 12px;
+    		margin-bottom: 7px;
+	}
+
+	.gallery-card p {
+    		font-size: 12px;
+    		line-height: 1.5;
+    		opacity: 0.85;
+	}
+
+	@media (max-width: 900px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .navbar {
+        left: 15px;
+        right: 15px;
+        justify-content: center;
+    }
+
+    .navbar a {
+        margin-left: 10px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-title {
+        font-size: 32px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+
+    <div class="menu">
+        <a href="homepage.html">HOME</a>
+        <a href="selfintro.html">ABOUT ME</a>
+        <a href="familia.html">GALLERY</a>
+        <a href="edupage.html">EDUCATION</a>
+        <a href="exppage.html">EXPERIENCES</a>
+        <a href="contactme.html">CONTACT</a>
+    </div>
+
+</div>
+
+
+
+<section class="gallery-container">
+
+    <h1 class="gallery-title">MY GALLERY</h1>
+
+    <p class="gallery-description">
+        A COLLECTION OF MY MEMORIES
+    </p>
+
+
+
+    <div class="gallery-category">
+
+        <h2 class="category-title">01 — MY FAMILY</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid1.mp4" type="video/mp4">
+                </video>
+                <h3>Family Video</h3>
+                <p>My Sister Graduation Day.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr3.jpg" alt="Family Photo 1">
+                <h3>Family Gathering</h3>
+                <p>Precious moments together.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr4.jpg" alt="Family Photo 2">
+                <h3>Beautiful Memories</h3>
+                <p>Memories that I will always treasure.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr5.jpg" alt="Family Photo 3">
+                <h3>My Loved Ones</h3>
+                <p>My greatest blessing.</p>
+            </div>
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid2.mp4" type="video/mp4">
+                </video>
+                <h3>Family Moments</h3>
+                <p>Moments worth remembering.</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="gallery-category">
+
+        <h2 class="category-title">02 — MY FRIENDS</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid3.mp4" type="video/mp4">
+                </video>
+                <h3>Friends Video</h3>
+                <p>Unforgettable moments together.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr6.jpg" alt="Friends Photo 1">
+                <h3>Friendship</h3>
+                <p>Good friends make life better.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr7.jpg" alt="Friends Photo 2">
+                <h3>Happy Moments</h3>
+                <p>Smiles and laughter together.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr8.jpg" alt="Friends Photo 3">
+                <h3>My Internship Friends</h3>
+                <p>Creating memories with friends.</p>
+            </div>
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid4.mp4" type="video/mp4">
+                </video>
+                <h3>Friendship Memories</h3>
+                <p>Moments to remember forever.</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- CATEGORY 3: UNIVERSITY LIFE -->
+    <div class="gallery-category">
+
+        <h2 class="category-title">03 — UNIVERSITY LIFE</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid5.mp4" type="video/mp4">
+                </video>
+                <h3>CTU Roleplay – Semester 2</h3>
+                <p>A memorable classroom activity where we learned through roleplay, teamwork and interactive participation.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr9.jpg" alt="University Photo 1">
+                <h3>My Kokurikulum Circle</h3>
+                <p>A little journey filled with laughter and friendship.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr10.jpg" alt="University Photo 2">
+                <h3>Five Semesters, One Class</h3>
+                <p>From Semester 1 to Semester 5, growing, learning and creating memories together. Grateful for the people who made this journey more meaningful.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr11.jpg" alt="University Photo 3">
+                <h3>Classroom Moments</h3>
+                <p>A little snapshot of friendship, laughter and everyday moments with my classmates. Sometimes, the simplest moments become the best memories.</p>
+            </div>
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid6.mp4" type="video/mp4">
+                </video>
+                <h3>Koko Class Memories – Semester 3</h3>
+                <p>A little fun, a lot of laughter, and memories worth keeping.</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="gallery-category">
+
+        <h2 class="category-title">04 — RANDOM MOMENTS</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <video controls>
+                    <source src="vid7.mp4" type="video/mp4">
+                </video>
+                <h3>Outfit of the Day (OOTD)</h3>
+                <p>A little outfit moment, capturing my personal style and everyday fashion choices.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr12.jpg" alt="Random Photo 1">
+                <h3>My Favourite Food – Roti Canai</h3>
+                <p>A good meal always makes my day better. No matter the time, roti canai will always be one of my favourite comfort foods!</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr13.jpg" alt="Random Photo 2">
+                <h3>Beautiful View</h3>
+                <p>A peaceful sunset, beautiful scenery and a moment I wish could last a little longer. One of my favourite views to admire.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="gmbr14.jpg" alt="Random Photo 3">
+                <h3>Behind the Lens</h3>
+                <p>One of my favourite moments as a photographer and videographer. Capturing special moments, telling stories through visuals and creating memories behind the camera.</p>
+            </div>
+
+</section>
+
+</body>
+</html>
